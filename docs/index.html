@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A Go telecom operations domain for network inventory, service incidents, capacity management, and SLA reporting.">
+  <title>ECO Telecom Command Center</title>
+  <style>
+    :root { color-scheme: dark; font-family: Inter, ui-sans-serif, system-ui, sans-serif; background: #101722; color: #edf2fb; }
+    body { margin: 0; line-height: 1.6; }
+    main { max-width: 920px; margin: 0 auto; padding: 4rem 1.5rem; }
+    .eyebrow { color: #80baff; text-transform: uppercase; letter-spacing: .14em; font-weight: 700; font-size: .8rem; }
+    h1 { font-size: clamp(2.4rem, 7vw, 4.7rem); line-height: 1.04; margin: .8rem 0 1rem; }
+    .lead { max-width: 680px; color: #bac8db; font-size: 1.2rem; }
+    section { border-top: 1px solid #34465c; margin-top: 2rem; padding-top: 1rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1rem; }
+    article { background: #182436; border: 1px solid #2e4560; border-radius: 12px; padding: 1rem; }
+    h2 { font-size: 1.35rem; } h3 { margin-top: .2rem; color: #9bc9ff; }
+    code { color: #a8d1ff; background: #1e3047; padding: .15rem .35rem; border-radius: 4px; }
+    a { color: #a8d1ff; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="eyebrow">ECO-SYS · Go telecom operations</p>
+    <h1>See the network. Act on service.</h1>
+    <p class="lead">An operations-focused command-center core that brings network inventory, incident timelines, effective capacity, and SLA performance into one clear snapshot.</p>
+    <section>
+      <h2>Network operations</h2>
+      <div class="grid">
+        <article><h3>Inventory</h3><p>Track technology, site-level capacity, utilization, and online/degraded/offline state.</p></article>
+        <article><h3>Incidents</h3><p>Associate service issues with known elements; record response and resolution times.</p></article>
+        <article><h3>Capacity</h3><p>Adjust available Mbps for degraded and offline assets, and surface unserved demand.</p></article>
+        <article><h3>SLA</h3><p>Measure response and resolution target compliance, including overdue open incidents.</p></article>
+      </div>
+    </section>
+    <section>
+      <h2>Run locally</h2>
+      <p>Run <code>go run ./cmd/demo</code> from the repository root for a JSON operations snapshot. Validate with <code>go test ./...</code>.</p>
+      <p><a href="architecture.md">Read the architecture guide</a> · <a href="https://github.com/simoouahbiGHALINOA/eco-telecom-command-center">Source repository</a></p>
+    </section>
+  </main>
+</body>
+</html>

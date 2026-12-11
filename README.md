@@ -1,39 +1,55 @@
-# ECO Telecom Command Center
+<div align="center">
 
-A standard-library Go operations core for telecom network inventory, service incidents, aggregate capacity, and time-based SLA reporting.
+# eco-telecom-command-center
 
-## What it does
+**ECO-SYS | Telecom Command Center**
 
-- Validates network elements, technologies, operating state, capacity, and traffic utilization.
-- Tracks incidents against inventory elements through response and resolution timestamps.
-- Calculates nominal and effective network capacity; degraded elements contribute 60% of their nominal capacity and offline elements contribute none.
-- Reports available versus unserved traffic capacity.
-- Evaluates response and resolution targets, including breaches that remain open.
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/simoouahbiGHALINOA/eco-telecom-command-center/blob/main/LICENSE)
+[![Technology: Go](https://img.shields.io/badge/Technology-Go-informational.svg)](https://github.com/simoouahbiGHALINOA/eco-telecom-command-center)
 
-The project is an in-memory domain layer with no external service or database dependency. It can be integrated behind network-management APIs and operator dashboards.
+</div>
 
-## Run the demo
+---
 
-```powershell
-go run ./cmd/demo
-```
+## Overview
 
-The demo prints a JSON capacity and SLA snapshot for a small multi-technology network.
-
-## Validate
-
-```powershell
-gofmt -w .
-go vet ./...
-go test ./...
-go build ./...
-```
+**eco-telecom-command-center** is the ECO-SYS project for operations and command workflows. It is maintained as
+an independent repository, with its own source, project identity, and release
+history. This README describes this repository specifically; it does not
+replace its project or claim features that are not implemented here.
 
 ## Project layout
 
-- `internal/commandcenter`: network inventory, incident lifecycle, capacity, and SLA calculations.
-- `cmd/demo`: runnable operations snapshot.
-- `docs/architecture.md`: capacity formulas and SLA evaluation rules.
-- `docs/index.html`: project overview published through GitHub Pages.
+- src/ - application or library source.
+- public/ - static assets, when used by this project.
+- .github/workflows/ - repository automation and CI.
+- LICENSE - the license terms applying to this repository.
 
-See [the architecture guide](docs/architecture.md) for status and timing semantics.
+## Development
+
+The primary implementation technology is **Go**.
+
+```powershell
+go test ./...
+```
+
+Run the project-specific CI workflow before publishing changes. Add required
+credentials only through the host's secret manager; do not commit secrets.
+
+## ECO-SYS integration
+
+This project is maintained as part of the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem).
+
+## License
+
+This repository's license is documented in [MIT](https://github.com/simoouahbiGHALINOA/eco-telecom-command-center/blob/main/LICENSE).
+See the [ECO-SYS ecosystem](https://github.com/simoouahbiGHALINOA/HYPERSCALE-ecosystem)
+for related projects and shared tooling.
+
+---
+
+<div align="center">
+
+[Repository](https://github.com/simoouahbiGHALINOA/eco-telecom-command-center) | [README](https://github.com/simoouahbiGHALINOA/eco-telecom-command-center#readme) | [License](https://github.com/simoouahbiGHALINOA/eco-telecom-command-center/blob/main/LICENSE)
+
+</div>

@@ -1,0 +1,16 @@
+services:
+  app:
+    image: golang:1.25-alpine
+    init: true
+    working_dir: /workspace
+    environment:
+      GOCACHE: /tmp/go-build
+      GOMODCACHE: /go/pkg/mod
+    volumes:
+      - .:/workspace:ro
+      - go-build:/tmp/go-build
+      - go-mod:/go/pkg/mod
+    command: ["go", "run", "./cmd/demo"]
+volumes:
+  go-build:
+  go-mod:
